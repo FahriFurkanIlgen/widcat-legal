@@ -1,3 +1,4 @@
 # Widcat
 
-Widcat uygulamasının destek sayfası / Support page of the Widcat app: https://fahrifurkanilgen.github.io/widcat-legal/
+- Destek / Support: https://fahrifurkanilgen.github.io/widcat-legal/
+- Gizlilik Politikası / Privacy Policy: https://fahrifurkanilgen.github.io/widcat-legal/privacy.html
